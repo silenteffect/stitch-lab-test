@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DiaPLT Lab | Pioneering Diagnostic Laboratory Medicine</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "surface-dim": "#dbdad9",
+                "surface": "#fbf9f8",
+                "on-tertiary-container": "#c98400",
+                "background": "#fbf9f8",
+                "outline": "#75777f",
+                "surface-tint": "#4e5e81",
+                "on-tertiary": "#ffffff",
+                "on-secondary-fixed-variant": "#004395",
+                "primary-fixed-dim": "#b6c6ef",
+                "on-secondary-fixed": "#001a42",
+                "surface-container-high": "#eae8e7",
+                "on-primary-fixed": "#081b3a",
+                "error-container": "#ffdad6",
+                "outline-variant": "#c5c6cf",
+                "on-tertiary-fixed": "#291800",
+                "error": "#ba1a1a",
+                "surface-bright": "#fbf9f8",
+                "secondary-fixed": "#d8e2ff",
+                "primary": "#031635",
+                "secondary-container": "#6399ff",
+                "surface-variant": "#e4e2e2",
+                "on-error-container": "#93000a",
+                "secondary-fixed-dim": "#aec6ff",
+                "on-primary": "#ffffff",
+                "primary-container": "#1a2b4b",
+                "inverse-on-surface": "#f2f0f0",
+                "inverse-surface": "#303030",
+                "inverse-primary": "#b6c6ef",
+                "on-primary-container": "#8293b8",
+                "on-secondary-container": "#00306f",
+                "on-background": "#1b1c1c",
+                "tertiary": "#231400",
+                "on-tertiary-fixed-variant": "#633f00",
+                "surface-container-highest": "#e4e2e2",
+                "surface-container-low": "#f5f3f3",
+                "tertiary-fixed": "#ffddb4",
+                "tertiary-fixed-dim": "#ffb954",
+                "on-surface": "#1b1c1c",
+                "on-primary-fixed-variant": "#364768",
+                "on-surface-variant": "#44474e",
+                "secondary": "#115bbe",
+                "surface-container": "#efeded",
+                "on-secondary": "#ffffff",
+                "tertiary-container": "#3f2600",
+                "on-error": "#ffffff",
+                "primary-fixed": "#d8e2ff",
+                "surface-container-lowest": "#ffffff"
+              },
+              fontFamily: {
+                "headline": ["Inter"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm h-16">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 h-full">
+<div class="text-xl font-bold tracking-tighter text-blue-950">DiaPLT Lab</div>
+<div class="hidden md:flex items-center space-x-8 font-inter text-sm font-medium tracking-tight">
+<a class="text-blue-700 font-semibold border-b-2 border-blue-700 pb-1" href="#home">Home</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors duration-300" href="#about">About</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors duration-300" href="#research">Research</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors duration-300" href="#publications">Publications</a>
+<a class="text-slate-600 hover:text-blue-900 transition-colors duration-300" href="#members">Members</a>
+<a class="px-5 py-2 bg-primary text-white rounded-md hover:bg-secondary transition-all duration-200" href="#contact">Contact Us</a>
+</div>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-16 overflow-hidden bg-surface" id="home">
+<div class="absolute inset-0 z-0 opacity-10">
+<div class="absolute right-0 top-0 w-1/2 h-full bg-primary-container clip-path-polygon"></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-16 items-center relative z-10">
+<div class="space-y-8">
+<div class="inline-flex items-center space-x-2 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">
+<span>Precision Diagnostics</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter text-primary leading-[1.1]">
+                    Pioneering Diagnostic <br/><span class="text-secondary">Laboratory Medicine</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                    Chonbuk National University &amp; Hospital, DiaPLT Lab. Advancing hematology through innovative research in platelet function and clinical biomarkers.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-white font-semibold rounded-md hover:bg-secondary transition-all transform hover:-translate-y-1" href="#research">
+                        Explore Research
+                        <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center px-8 py-4 border border-outline-variant text-primary font-semibold rounded-md hover:bg-surface-container transition-all" href="#about">
+                        Learn More
+                    </a>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-square rounded-2xl overflow-hidden shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Microscopic hematology research" class="w-full h-full object-cover" data-alt="Close-up high-resolution microscopic view of human blood cells with vibrant red and purple tones in a clinical lab setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjMvO3td8Tw9jR8aFN8mMGIF50cOU0IHohqawYCUGL2dgbQv2hZ5vZ7cXi45peDgCTBPVuDaGYFmFbr23sTq90H-9iKMid6Svgt-DEMXI5ChZ1LMgySHtDhv64yoU8_iXpI5zSj5XU8dkHNPEGmhU2dH-YMHjOqXNh_RKvzLopePEIjAnsQt1xcH1uYqqlAFuoTqLlarNXl_3BoP9IxjU10FaKDoEjqx661qbZo5HK3GtwTFSAQYsnFRWQRvTT2VRg7LeIHjXG5SFJ"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-xl shadow-xl max-w-[240px]">
+<div class="flex items-center space-x-4">
+<div class="bg-secondary-container p-3 rounded-full">
+<span class="material-symbols-outlined text-white">biotech</span>
+</div>
+<div>
+<div class="text-2xl font-bold text-primary">15+</div>
+<div class="text-xs text-on-surface-variant font-medium">Ongoing Projects</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PI Section (About Us) -->
+<section class="py-24 bg-surface-container-low" id="about">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5">
+<div class="relative group">
+<div class="absolute inset-0 bg-primary rounded-xl translate-x-4 translate-y-4 -z-10 transition-transform group-hover:translate-x-2 group-hover:translate-y-2"></div>
+<img alt="Prof. Seung-yeob Lee" class="w-full h-[500px] object-cover rounded-xl shadow-lg grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a male medical professor in a white lab coat sitting in a modern office with medical books in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUpcKe7ZU6I1OklA6OXpiCiLzIGux1aUKhzfBvwxdCnKOjaThjyCfWl5laAenYYulXxtMw0RjIabI38d6P9c_VzfrLKQWGR7PHTzQfHr4nKvMyz70iuXsqWy-C8M2sb4DXKcYJhW7YeE_QvJbJuqnJZ58ldxJm8rx20Sg9wcV-fOhhuHlormQiG7v7t2n0QoDM2JlyK1vLM4OsThgxx8amCpDWMbJ9_zlopTWmEGu4nWtCA-Q0tOETYkWK-4OfaJiqNlhW6XlQdSY3"/>
+</div>
+</div>
+<div class="md:col-span-7 space-y-6">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm">Principal Investigator</span>
+<h2 class="text-4xl font-extrabold text-primary">Prof. Seung-yeob Lee</h2>
+<p class="text-lg text-on-surface-variant italic font-medium leading-relaxed">
+                        "Our mission is to bridge the gap between bench research and clinical diagnostics to improve patient outcomes in hematological disorders."
+                    </p>
+<div class="space-y-4 text-on-surface-variant leading-relaxed">
+<p>
+                            DiaPLT Lab at Chonbuk National University focus on the intricate mechanisms of platelet function and their implications in systemic health. Under the leadership of Prof. Lee, we combine state-of-the-art diagnostic technologies with foundational research.
+                        </p>
+<p>
+                            Our team is dedicated to uncovering new biomarkers that can predict and manage complex hematological conditions, ensuring that the Laboratory Medicine Department remains at the forefront of medical innovation.
+                        </p>
+</div>
+<div class="pt-6 grid grid-cols-2 gap-8 border-t border-outline-variant/30">
+<div>
+<div class="text-sm font-bold text-primary uppercase tracking-tighter">Affiliation</div>
+<div class="text-on-surface-variant">CBNU Hospital, Dept. of Laboratory Medicine</div>
+</div>
+<div>
+<div class="text-sm font-bold text-primary uppercase tracking-tighter">Research Focus</div>
+<div class="text-on-surface-variant">Diagnostic Hematology &amp; Platelet Biology</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Research Section (Bento Grid) -->
+<section class="py-24 bg-surface" id="research">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-extrabold text-primary tracking-tight">Core Research Areas</h2>
+<div class="w-16 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group p-8 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-transparent hover:border-secondary-container/20">
+<div class="mb-6 inline-flex p-4 rounded-lg bg-blue-50 text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">bloodtype</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Diagnostic Hematology</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Developing advanced protocols for early detection of myeloid and lymphoid malignancies using multi-parametric flow cytometry and molecular integration.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="group p-8 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-transparent hover:border-secondary-container/20">
+<div class="mb-6 inline-flex p-4 rounded-lg bg-blue-50 text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">magnification_small</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Platelet Function</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Investigating platelet signaling pathways in thrombosis and inflammation, focusing on novel receptors that modulate hyper-responsiveness in diabetic patients.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="group p-8 bg-surface-container-lowest rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-transparent hover:border-secondary-container/20">
+<div class="mb-6 inline-flex p-4 rounded-lg bg-blue-50 text-secondary group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">query_stats</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Biomarker Discovery</h3>
+<p class="text-on-surface-variant leading-relaxed">
+                        Utilizing proteomic and genomic screening to identify circulatory biomarkers for precision monitoring of hematological therapy response.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Publications Section -->
+<section class="py-24 bg-surface-container-low" id="publications">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="space-y-4">
+<h2 class="text-4xl font-extrabold text-primary tracking-tight">Publications &amp; Achievements</h2>
+<p class="text-on-surface-variant max-w-lg">Selected scholarly contributions to clinical laboratory medicine and hematology research.</p>
+</div>
+<button class="text-secondary font-bold inline-flex items-center hover:underline decoration-2 underline-offset-4">
+                    View Full Archive
+                    <span class="material-symbols-outlined ml-1">open_in_new</span>
+</button>
+</div>
+<div class="space-y-4">
+<!-- Publication 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex items-start gap-6 group hover:bg-white transition-all">
+<div class="text-slate-400 font-bold text-lg pt-1">2024</div>
+<div class="flex-1">
+<h4 class="text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-2">Integrated molecular diagnostics for myeloproliferative neoplasms: A prospective clinical evaluation.</h4>
+<p class="text-sm text-on-surface-variant italic">Journal of Clinical Laboratory Medicine, Vol 42, No 3, pp 112-128.</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-secondary">picture_as_pdf</span>
+</div>
+<!-- Publication 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex items-start gap-6 group hover:bg-white transition-all">
+<div class="text-slate-400 font-bold text-lg pt-1">2023</div>
+<div class="flex-1">
+<h4 class="text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-2">Platelet-derived microvesicles as biomarkers for cardiovascular risk in metabolic syndrome.</h4>
+<p class="text-sm text-on-surface-variant italic">Hematology &amp; Thrombosis Research, 15(4), 456-467.</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-secondary">picture_as_pdf</span>
+</div>
+<!-- Publication 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-lg shadow-sm flex items-start gap-6 group hover:bg-white transition-all">
+<div class="text-slate-400 font-bold text-lg pt-1">2023</div>
+<div class="flex-1">
+<h4 class="text-lg font-bold text-primary group-hover:text-secondary transition-colors mb-2">Automation trends in high-volume hematology laboratories: Performance analysis of latest CBC analyzers.</h4>
+<p class="text-sm text-on-surface-variant italic">Korean Journal of Laboratory Medicine, 38(2), 89-101.</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-secondary">picture_as_pdf</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Members Section -->
+<section class="py-24 bg-surface" id="members">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-extrabold text-primary tracking-tight">Our Research Team</h2>
+<p class="text-on-surface-variant">The brilliant minds driving our diagnostic innovations.</p>
+</div>
+<div class="space-y-16">
+<!-- Principal Investigator (Single Row) -->
+<div>
+<h3 class="text-sm font-bold text-secondary tracking-[0.2em] uppercase mb-8 border-b border-outline-variant pb-2">Principal Investigator</h3>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-4 border-surface-container-high group-hover:border-secondary transition-all">
+<img alt="Prof. Seung-yeob Lee" class="w-full h-full object-cover" data-alt="Close up portrait of male scientist in clinical office wearing white lab coat and glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdN4mmnTrDhi3EdQRc2iBMvukFHqXatUU4Y_hEZBh6H7wLivNZUZwTkww4TRExpacVcdevmlAb1eEGsmFYhykRUvRaJ0FjF4bEOawIqPXyzqc71_Cb5AsHaWH2iTcX3lohTICC3I-u_-3AlMumxsOpO-OGOq_bJybBc6hwEFMcKbvhJfe8bktMRN0b-3RK4zh4qwpS_qQUmlMPEzqgZL33_agakzUVBXQXxqII4gj8zGfYbpMoe6HT3U5SPjVSOuCCuvFmUnmc3lBs"/>
+</div>
+<h4 class="font-bold text-primary">Seung-yeob Lee, M.D., Ph.D.</h4>
+<p class="text-sm text-on-surface-variant">Professor &amp; Lab Director</p>
+</div>
+</div>
+</div>
+<!-- Researchers & Students -->
+<div>
+<h3 class="text-sm font-bold text-secondary tracking-[0.2em] uppercase mb-8 border-b border-outline-variant pb-2">Researchers &amp; Students</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-2 border-surface-container group-hover:border-secondary transition-all grayscale group-hover:grayscale-0">
+<img alt="Researcher" class="w-full h-full object-cover" data-alt="Professional female medical researcher smiling in a bright hospital setting wearing lab attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjSfm2ZLNnF8YEb_zuZmq552uBqoZCFMtiPCcsgivR-MgjmZYzB51QFuupafVazG--CpPu0PbvA2W1ftgO2QfswbCMRyjpwgBleStw1_z_HX0mjc2nYHlo-0HoNaPWaMEiQeIdpVkbLduCijOCMLS0OkELRktQkTJSrj64OHTlSBLAHch7PYTJt1TNbVz-CZli0b-zCSYxzF6zsCRNFiRXzlNsCMjRcctEGtZj4JB4s533Hw27T9hC52k-DJRUxxPf6aFMjV2acmR4"/>
+</div>
+<h4 class="font-bold text-primary text-sm">Min-ji Kim</h4>
+<p class="text-xs text-on-surface-variant">Postdoctoral Researcher</p>
+</div>
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-2 border-surface-container group-hover:border-secondary transition-all grayscale group-hover:grayscale-0">
+<img alt="Researcher" class="w-full h-full object-cover" data-alt="Young male student in a laboratory environment looking focused and professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATitFvjvPg7qQlvoiXAbARE-UWEIXXmMqvr8PA_8VRqx9hhcNGTDcKODwrAADxRYSRysCvUQfF4dwe5tvRKgSqo39yqi1_IgxYszHvEwWx29x4KqNgGE8M5Xwc8n7OV3qPtclKOsM_fzAKs9iwqbcCILglczQ8tf5NRuEGaaQXPkBDnjDgGenNQN_BdntFQRockfCFknidhUDkLbrP5fIvfYYKOT8xCtUDlI2gVVUIS1slWBIGountbMgQAhoiWB_yD52J6ubcNPbv"/>
+</div>
+<h4 class="font-bold text-primary text-sm">Ji-hoon Park</h4>
+<p class="text-xs text-on-surface-variant">Ph.D. Candidate</p>
+</div>
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-2 border-surface-container group-hover:border-secondary transition-all grayscale group-hover:grayscale-0">
+<img alt="Researcher" class="w-full h-full object-cover" data-alt="Female graduate student in lab coat with a microscope in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWPvkhgaGm9TyPP-Piv6XVlOxSAov9dTpxQIQOzdSiskWQ1e7PwnZ9O0vKUau5FY9ykptWcmhWev62TdKjipXP_BZsG9sBj5DDVtmBADJDk64iVti6354D8XOoKTJhamn_hX3R7pSdWCDYqtfV2nDenupXKJzpFwseypBKAdkwoK9UGhGq7kaQC2DK9Zb65l0RAxac7jxtHAsoYc5_gowPj2qH3PkiOCbNULB5rr5PPg7ivy2Pzz__zw7u-tE54mKHgkmrqpvkNYot"/>
+</div>
+<h4 class="font-bold text-primary text-sm">So-hee Lee</h4>
+<p class="text-xs text-on-surface-variant">Master Student</p>
+</div>
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-2 border-surface-container group-hover:border-secondary transition-all grayscale group-hover:grayscale-0">
+<img alt="Researcher" class="w-full h-full object-cover" data-alt="Confident male researcher in modern clinical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvQltIOiNZtXA8vPeJa1Z98LshlgJ0OJ4l-2zH0OJWY01WoOrbfWiX1YHldMKQcxA9Nta5Ubbb-RINxgUdq3rPvQKaXr-om_3kPgzGfD5ywRVLjIA1EN6giTFL5yHsyxgipismJM_5x9v2g0Qvd5W0-SJq-vdLPOqJiEvSUxmAxalD5fBY7MChYLHVaoD5f4DMxS7Eqa2dqoHWPAnXmX5yXyM6obzEWYLMYJbx2rPSmnp2ecgkUGNwI-WS-hzEEIf6oOF-Nq50hSVr"/>
+</div>
+<h4 class="font-bold text-primary text-sm">Jun-seo Choi</h4>
+<p class="text-xs text-on-surface-variant">Graduate Researcher</p>
+</div>
+<div class="group text-center">
+<div class="aspect-square rounded-full overflow-hidden mb-4 border-2 border-surface-container group-hover:border-secondary transition-all grayscale group-hover:grayscale-0">
+<img alt="Researcher" class="w-full h-full object-cover" data-alt="Young female medical student in a clean minimalist lab background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Zp5Vu8F0JhUcE0SHYO2Dxn-L7qSj9R5lRaiWH6E60A5IEYRYL59wWIDgKVLWzyzfEViCNaTuDUyz3AAwXgf1_1JmU01BB2_Xpa2T-AyuD6cG0rnCnWRY7oHe2AbZh7YEsbzBrxH1UUNNsqqU2KjkR8SYkhFH76nas0OgjADexJPARLtzJbSgqFVdTaAYtk8VQY2WPsDs1XN_yYyW9CbX1hOZ31gqneIZUKf57GjBeSuW1GVfc3WxKXrXgO5PfpD71vQRE3-jJDJv"/>
+</div>
+<h4 class="font-bold text-primary text-sm">Yu-na Kang</h4>
+<p class="text-xs text-on-surface-variant">Undergraduate Intern</p>
+</div>
+</div>
+</div>
+<!-- Alumni -->
+<div>
+<h3 class="text-sm font-bold text-secondary tracking-[0.2em] uppercase mb-4 border-b border-outline-variant pb-2">Alumni</h3>
+<div class="flex flex-wrap gap-x-8 gap-y-2">
+<span class="text-on-surface-variant text-sm">Sang-min Han (Ph.D., 2022)</span>
+<span class="text-on-surface-variant text-sm">Eun-ji Song (M.S., 2021)</span>
+<span class="text-on-surface-variant text-sm">Do-won Lee (Postdoc, 2020)</span>
+<span class="text-on-surface-variant text-sm">Hye-rin Jung (M.S., 2019)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 bg-slate-50 border-t border-slate-100" id="contact">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto px-8">
+<div class="space-y-6">
+<div class="text-lg font-bold text-blue-950">DiaPLT Lab</div>
+<p class="body-md font-inter leading-relaxed text-slate-500">
+                    Advancing the frontier of diagnostic laboratory medicine through platelet research and innovative clinical biomarkers.
+                </p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-sm font-bold text-primary uppercase tracking-widest">Contact Information</h4>
+<ul class="space-y-4 body-md font-inter leading-relaxed text-slate-600">
+<li class="flex items-start">
+<span class="material-symbols-outlined mr-3 text-secondary">location_on</span>
+<span>20 Geonji-ro, Deokjin-gu, Jeonju, Jeollabuk-do, Republic of Korea</span>
+</li>
+<li class="flex items-center">
+<span class="material-symbols-outlined mr-3 text-secondary">mail</span>
+<a class="hover:underline decoration-blue-500" href="mailto:sylee@jbnu.ac.kr">sylee@jbnu.ac.kr</a>
+</li>
+<li class="flex items-center">
+<span class="material-symbols-outlined mr-3 text-secondary">call</span>
+<span>+82-63-250-1111</span>
+</li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="text-sm font-bold text-primary uppercase tracking-widest">Quick Links</h4>
+<div class="grid grid-cols-2 gap-4">
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#home">Home</a>
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#about">About PI</a>
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#research">Research</a>
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#publications">Publications</a>
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#members">Members</a>
+<a class="text-slate-500 hover:underline decoration-blue-500 underline-offset-4" href="#">Privacy</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-slate-200">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm">© 2024 DiaPLT Lab. All rights reserved.</p>
+<div class="flex items-center space-x-2">
+<img alt="CBNU Hospital Logo" class="h-8 opacity-50 grayscale hover:grayscale-0 transition-all" data-alt="Minimalist abstract university logo symbol with geometric shapes in navy and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPyS9PqSJudvKpmqVkF2QlVQzbAlM89Fh3DTCvKHAlwR-2CqQl2hWvE6bkvdC7WEG8kiqE61lEseKQoxfrqu1_iLoWyKx1_ILWzFp-raACNAGy_-1Jban-f3m3Z_RLdj-SFH2A1o0e1eUZWe2YsP6vOuKBCoEtcsquKCCHqwCChA7j1XLMiRIGhKM8kdtBvbslyu5A2I75e-xiWR5Y2luw57gE7eOy5EOy1Tm7ab8reG-GZOW16prlF6JVl80H2_SLpBhBwMvuY0qs"/>
+<span class="text-xs font-bold text-slate-400">JBNU Medicine</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
